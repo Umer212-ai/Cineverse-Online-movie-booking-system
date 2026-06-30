@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product - AP07F</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    <link rel="stylesheet" href="admin.css">  
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>
+                    <i class="fas fa-crown"></i>
+                    <span>AdminPro</span>
+                </h2>
+            </div>
+            
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link active">
+                    <i class="fas fa-home"></i> Dashboard
+                </a>
+                <a href="manage_movies.php" class="nav-link">
+                    <i class="fas fa-users"></i> manage_movies
+                </a>
+                <a href="manage_theaters.php" class="nav-link">
+                    <i class="fas fa-box"></i> manage_theaters
+                </a>
+                <a href="manage_booking.php" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i> manage_booking
+                </a>
+                <a href="View_all_movies.php" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i> View_all_movies
+                </a>
+                <a href="view_all_theaters.php" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i> View_all_Theaters
+                </a>
+                <a href="logout.php" class="nav-link">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                
+                <div class="user-actions">
+                    <div class="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    
+                    <div class="user-profile">
+                        <div class="user-avatar">JD</div>
+                        <div class="user-info">
+                            <div>John Doe</div>
+                            <div class="text-secondary">Administrator</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Section -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-title">Total Revenue</div>
+                            <div class="stat-value">$24,580</div>
+                            <div class="stat-change">
+                                <i class="fas fa-arrow-up"></i> 12.5% from last month
+                            </div>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-title">New Customers</div>
+                            <div class="stat-value">1,245</div>
+                            <div class="stat-change">
+                                <i class="fas fa-arrow-up"></i> 8.2% from last month
+                            </div>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-title">Pending Orders</div>
+                            <div class="stat-value">32</div>
+                            <div class="stat-change down">
+                                <i class="fas fa-arrow-down"></i> 5% from last month
+                            </div>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-title">Avg. Response Time</div>
+                            <div class="stat-value">28m</div>
+                            <div class="stat-change">
+                                <i class="fas fa-arrow-down"></i> 1.2m from last month
+                            </div>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Charts Section -->
+            <div class="charts-row">
+                <div class="content-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-chart-line"></i> Revenue Overview</h2>
+                        <button class="btn">
+                            <i class="fas fa-download"></i> Export Report
+                        </button>
+                    </div>
+                    <div style="height: 300px; background: rgba(255,255,255,0.05); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary);">
+                        <i class="fas fa-chart-bar" style="font-size: 2.5rem; margin-right: 15px;"></i>
+                        Revenue Charts Visualization
+                    </div>
+                </div>
+                
+                <div class="content-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-user-friends"></i> User Distribution</h2>
+                    </div>
+                    <div style="height: 300px; background: rgba(255,255,255,0.05); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary);">
+                        <i class="fas fa-chart-pie" style="font-size: 2.5rem; margin-right: 15px;"></i>
+                        User Distribution Chart
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Recent Orders -->
+            <div class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-shopping-cart"></i> Recent Orders</h2>
+                    <button class="btn">
+                        <i class="fas fa-plus"></i> New Order
+                    </button>
+                </div>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD-7852</td>
+                                <td>John Smith</td>
+                                <td>May 15, 2023</td>
+                                <td>$128.50</td>
+                                <td><span class="status completed">Completed</span></td>
+                                <td><button class="btn" style="padding: 6px 12px; font-size: 0.9rem;">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-7851</td>
+                                <td>Sarah Johnson</td>
+                                <td>May 15, 2023</td>
+                                <td>$85.00</td>
+                                <td><span class="status processing">Processing</span></td>
+                                <td><button class="btn" style="padding: 6px 12px; font-size: 0.9rem;">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-7850</td>
+                                <td>Michael Brown</td>
+                                <td>May 14, 2023</td>
+                                <td>$245.75</td>
+                                <td><span class="status pending">Pending</span></td>
+                                <td><button class="btn" style="padding: 6px 12px; font-size: 0.9rem;">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-7849</td>
+                                <td>Emily Davis</td>
+                                <td>May 14, 2023</td>
+                                <td>$62.30</td>
+                                <td><span class="status completed">Completed</span></td>
+                                <td><button class="btn" style="padding: 6px 12px; font-size: 0.9rem;">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-7848</td>
+                                <td>Robert Wilson</td>
+                                <td>May 13, 2023</td>
+                                <td>$179.99</td>
+                                <td><span class="status completed">Completed</span></td>
+                                <td><button class="btn" style="padding: 6px 12px; font-size: 0.9rem;">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
